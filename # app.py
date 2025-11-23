@@ -13,5 +13,8 @@ while True:
         hours = float(hours)
         break            # input was valid, exit loop
     except ValueError:
-        print("Invalid input. Please enter a number (example: 2 or 3.5).")
+        print("Invalid input. Please enter a number (example: 2 or 3).")
+        
 weekly_hours = hours * 7  # estimate weekly gaming time
+
+print(f"If you keep this pace, you will game about {weekly_hours} hours this week.")
