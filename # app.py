@@ -14,3 +14,4 @@ while True:
         break            # input was valid, exit loop
     except ValueError:
         print("Invalid input. Please enter a number (example: 2 or 3.5).")
+weekly_hours = hours * 7  # estimate weekly gaming time
