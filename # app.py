@@ -3,3 +3,14 @@
 
 print("Welcome to the Gaming Time Tracker!")
 
+# Ask the user how many hours they gamed today
+
+# Convert input to a number and handle errors
+while True:
+    hours = input("How many hours did you game today? ")
+
+    try:
+        hours = float(hours)
+        break            # input was valid, exit loop
+    except ValueError:
+        print("Invalid input. Please enter a number (example: 2 or 3.5).")
